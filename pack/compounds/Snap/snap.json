@@ -14,11 +14,11 @@
             "name": "TKCM::Modeling_Toolbox::snap",
             "uriImported": "stream:/bifrostGraphShape1",
             "metadata": [
-                {
-                    "metaName": "icon",
-                    "metaType": "string",
-                    "metaValue": "../icon/tkcm.png"
-                },
+              {
+                "metaName": "icon",
+                "metaType": "string",
+                "metaValue": "../icon/tkcm_internal.png"
+              },
                 {
                     "metaName": "io_nodes",
                     "metadata": [

@@ -21,7 +21,7 @@
                 {
                     "metaName": "icon",
                     "metaType": "string",
-                    "metaValue": "../icon/tkcm_internal.png"
+                    "metaValue": "../../icon/tkcm_internal.png"
                 },
                 {
                     "metaName": "ParamEditorScrollbarPos",
@@ -76,6 +76,11 @@
                                             "metaValue": "1067.85 1104.57"
                                         },
                                         {
+                                            "metaName": "zValue",
+                                            "metaType": "string",
+                                            "metaValue": "39.000000"
+                                        },
+                                        {
                                             "metaName": "io_ports",
                                             "metadata": [
                                                 {
@@ -101,13 +106,11 @@
                                                 },
                                                 {
                                                     "metaName": "height_profile"
+                                                },
+                                                {
+                                                    "metaName": "profile_blend_ramp"
                                                 }
                                             ]
-                                        },
-                                        {
-                                            "metaName": "zValue",
-                                            "metaType": "string",
-                                            "metaValue": "39.000000"
                                         }
                                     ]
                                 },
@@ -265,7 +268,7 @@
                 {
                     "metaName": "ViewportRect",
                     "metaType": "string",
-                    "metaValue": "663.401 76 2422.2 1691"
+                    "metaValue": "658.585 76 2432.83 1692"
                 },
                 {
                     "metaName": "DisplayMode",
@@ -273,23 +276,28 @@
                     "metaValue": "2"
                 },
                 {
-                    "metaName": "zValue",
-                    "metaType": "string",
-                    "metaValue": "112.000000"
-                },
-                {
                     "metaName": "LayoutPos",
                     "metaType": "string",
-                    "metaValue": "-1482.97 807.171"
+                    "metaValue": "-1176.68 -487.803"
+                },
+                {
+                    "metaName": "zValue",
+                    "metaType": "string",
+                    "metaValue": "59.000000"
                 },
                 {
                     "metaName": "UILayout",
                     "metaType": "string",
-                    "metaValue": "{\n    \"NodeLayout\": {\n        \"hideUndeclaredPorts\": false,\n        \"items\": [\n            {\n                \"port\": \"strands\"\n            },\n            {\n                \"expanded\": false,\n                \"group\": \"Geometry\",\n                \"items\": [\n                    {\n                        \"port\": \"extrusion_shape\"\n                    },\n                    {\n                        \"port\": \"transfer_properties\"\n                    },\n                    {\n                        \"condition\": {\n                            \"action\": \"show\",\n                            \"op\": \"==\",\n                            \"port\": \"extrusion_shape\",\n                            \"value\": \"1\"\n                        },\n                        \"group\": \"Show based on: extrusion_shape\",\n                        \"items\": [\n                            {\n                                \"expanded\": false,\n                                \"group\": \"Tube\",\n                                \"items\": [\n                                    {\n                                        \"port\": \"tube_sides\"\n                                    },\n                                    {\n                                        \"port\": \"start_cap\"\n                                    },\n                                    {\n                                        \"port\": \"end_cap\"\n                                    }\n                                ],\n                                \"unique_id\": 8\n                            }\n                        ],\n                        \"unique_id\": 75\n                    },\n                    {\n                        \"condition\": {\n                            \"action\": \"show\",\n                            \"op\": \"==\",\n                            \"port\": \"extrusion_shape\",\n                            \"value\": \"2\"\n                        },\n                        \"group\": \"Show based on: extrusion_shape\",\n                        \"items\": [\n                            {\n                                \"expanded\": false,\n                                \"group\": \"Custom\",\n                                \"items\": [\n                                    {\n                                        \"port\": \"start_profile\"\n                                    },\n                                    {\n                                        \"port\": \"end_profile\"\n                                    },\n                                    {\n                                        \"port\": \"alignment\"\n                                    },\n                                    {\n                                        \"port\": \"align_from_center\"\n                                    },\n                                    {\n                                        \"port\": \"close_extrusion\"\n                                    },\n                                    {\n                                        \"port\": \"normalize_from_center\"\n                                    }\n                                ],\n                                \"unique_id\": 12\n                            }\n                        ],\n                        \"unique_id\": 110\n                    },\n                    {\n                        \"port\": \"reverse_normals\"\n                    },\n                    {\n                        \"port\": \"create_UVs\"\n                    },\n                    {\n                        \"port\": \"transfer_strand_prop\"\n                    }\n                ],\n                \"unique_id\": 3\n            },\n            {\n                \"expanded\": false,\n                \"group\": \"Size\",\n                \"items\": [\n                    {\n                        \"port\": \"use_point_size\"\n                    },\n                    {\n                        \"port\": \"size\"\n                    },\n                    {\n                        \"port\": \"size_profile\"\n                    },\n                    {\n                        \"port\": \"taper_profile\"\n                    },\n                    {\n                        \"port\": \"width\"\n                    },\n                    {\n                        \"port\": \"width_fcurve\"\n                    },\n                    {\n                        \"port\": \"height\"\n                    },\n                    {\n                        \"port\": \"height_profile\"\n                    }\n                ],\n                \"unique_id\": 19\n            },\n            {\n                \"port\": \"width_profile\"\n            },\n            {\n                \"expanded\": true,\n                \"group\": \"Height\",\n                \"unique_id\": 26\n            },\n            {\n                \"expanded\": false,\n                \"group\": \"Rotation\",\n                \"items\": [\n                    {\n                        \"port\": \"rotation\"\n                    },\n                    {\n                        \"port\": \"twist\"\n                    },\n                    {\n                        \"port\": \"twist_profile\"\n                    },\n                    {\n                        \"port\": \"PTF_uv_vector\"\n                    }\n                ],\n                \"unique_id\": 29\n            },\n            {\n                \"expanded\": true,\n                \"group\": \"Color\",\n                \"items\": [\n                    {\n                        \"port\": \"transfer_color\"\n                    },\n                    {\n                        \"port\": \"color_property\"\n                    }\n                ],\n                \"unique_id\": 33\n            },\n            {\n                \"expanded\": true,\n                \"group\": \"UV Mapping\",\n                \"items\": [\n                    {\n                        \"port\": \"uv_property\"\n                    },\n                    {\n                        \"port\": \"uv_indices_property\"\n                    },\n                    {\n                        \"port\": \"dcc_name\"\n                    }\n                ],\n                \"unique_id\": 36\n            },\n            {\n                \"expanded\": true,\n                \"group\": \"Framing\",\n                \"items\": [\n                    {\n                        \"port\": \"update_framing\"\n                    },\n                    {\n                        \"port\": \"up_vector\"\n                    },\n                    {\n                        \"port\": \"up_vector_property\"\n                    },\n                    {\n                        \"port\": \"framing_algorithm\"\n                    }\n                ],\n                \"unique_id\": 40\n            }\n        ]\n    }\n}\n"
+                    "metaValue": "{\n    \"NodeLayout\": {\n        \"hideUndeclaredPorts\": false,\n        \"items\": [\n            {\n                \"port\": \"strands\"\n            },\n            {\n                \"expanded\": false,\n                \"group\": \"Geometry\",\n                \"items\": [\n                    {\n                        \"port\": \"extrusion_shape\"\n                    },\n                    {\n                        \"port\": \"transfer_properties\"\n                    },\n                    {\n                        \"condition\": {\n                            \"action\": \"show\",\n                            \"op\": \"==\",\n                            \"port\": \"extrusion_shape\",\n                            \"value\": \"1\"\n                        },\n                        \"group\": \"Show based on: extrusion_shape\",\n                        \"items\": [\n                            {\n                                \"expanded\": false,\n                                \"group\": \"Tube\",\n                                \"items\": [\n                                    {\n                                        \"port\": \"tube_sides\"\n                                    },\n                                    {\n                                        \"port\": \"start_cap\"\n                                    },\n                                    {\n                                        \"port\": \"end_cap\"\n                                    }\n                                ],\n                                \"unique_id\": 8\n                            }\n                        ],\n                        \"unique_id\": 75\n                    },\n                    {\n                        \"condition\": {\n                            \"action\": \"show\",\n                            \"op\": \"==\",\n                            \"port\": \"extrusion_shape\",\n                            \"value\": \"2\"\n                        },\n                        \"group\": \"Show based on: extrusion_shape\",\n                        \"items\": [\n                            {\n                                \"expanded\": false,\n                                \"group\": \"Custom\",\n                                \"items\": [\n                                    {\n                                        \"port\": \"start_profile\"\n                                    },\n                                    {\n                                        \"port\": \"end_profile\"\n                                    },\n                                    {\n                                        \"port\": \"alignment\"\n                                    },\n                                    {\n                                        \"port\": \"align_from_center\"\n                                    },\n                                    {\n                                        \"port\": \"close_extrusion\"\n                                    },\n                                    {\n                                        \"port\": \"normalize_from_center\"\n                                    },\n                                    {\n                                        \"port\": \"profile_blend_ramp\"\n                                    }\n                                ],\n                                \"unique_id\": 12\n                            }\n                        ],\n                        \"unique_id\": 110\n                    },\n                    {\n                        \"port\": \"reverse_normals\"\n                    },\n                    {\n                        \"port\": \"create_UVs\"\n                    },\n                    {\n                        \"port\": \"transfer_strand_prop\"\n                    }\n                ],\n                \"unique_id\": 3\n            },\n            {\n                \"expanded\": false,\n                \"group\": \"Size\",\n                \"items\": [\n                    {\n                        \"port\": \"use_point_size\"\n                    },\n                    {\n                        \"port\": \"size\"\n                    },\n                    {\n                        \"port\": \"size_profile\"\n                    },\n                    {\n                        \"port\": \"taper_profile\"\n                    },\n                    {\n                        \"port\": \"width\"\n                    },\n                    {\n                        \"port\": \"width_fcurve\"\n                    },\n                    {\n                        \"port\": \"height\"\n                    },\n                    {\n                        \"port\": \"height_profile\"\n                    }\n                ],\n                \"unique_id\": 19\n            },\n            {\n                \"port\": \"width_profile\"\n            },\n            {\n                \"expanded\": true,\n                \"group\": \"Height\",\n                \"unique_id\": 26\n            },\n            {\n                \"expanded\": false,\n                \"group\": \"Rotation\",\n                \"items\": [\n                    {\n                        \"port\": \"rotation\"\n                    },\n                    {\n                        \"port\": \"twist\"\n                    },\n                    {\n                        \"port\": \"twist_profile\"\n                    },\n                    {\n                        \"port\": \"PTF_uv_vector\"\n                    }\n                ],\n                \"unique_id\": 29\n            },\n            {\n                \"expanded\": true,\n                \"group\": \"Color\",\n                \"items\": [\n                    {\n                        \"port\": \"transfer_color\"\n                    },\n                    {\n                        \"port\": \"color_property\"\n                    }\n                ],\n                \"unique_id\": 33\n            },\n            {\n                \"expanded\": true,\n                \"group\": \"UV Mapping\",\n                \"items\": [\n                    {\n                        \"port\": \"uv_property\"\n                    },\n                    {\n                        \"port\": \"uv_indices_property\"\n                    },\n                    {\n                        \"port\": \"dcc_name\"\n                    }\n                ],\n                \"unique_id\": 36\n            },\n            {\n                \"expanded\": true,\n                \"group\": \"Framing\",\n                \"items\": [\n                    {\n                        \"port\": \"update_framing\"\n                    },\n                    {\n                        \"port\": \"up_vector\"\n                    },\n                    {\n                        \"port\": \"up_vector_property\"\n                    },\n                    {\n                        \"port\": \"framing_algorithm\"\n                    }\n                ],\n                \"unique_id\": 40\n            }\n        ]\n    }\n}\n"
                 },
                 {
                     "metaName": "PortExpandedState",
                     "metadata": [
+                        {
+                            "metaName": "Rotation",
+                            "metaType": "string",
+                            "metaValue": "0"
+                        },
                         {
                             "metaName": "Geometry.Custom",
                             "metaType": "string",
@@ -306,7 +314,7 @@
             "terminalStates": [
                 {
                     "name": "Core::Graph::terminal::proxy",
-                    "enabled": "true"
+                    "enabled": "false"
                 },
                 {
                     "name": "Core::Graph::terminal::diagnostic",
@@ -339,13 +347,13 @@
                     "portName": "alignment",
                     "portDirection": "input",
                     "portType": "MJCG::axisType",
-                    "portDefault": "Z"
+                    "portDefault": "Y"
                 },
                 {
                     "portName": "align_from_center",
                     "portDirection": "input",
                     "portType": "bool",
-                    "portDefault": "false"
+                    "portDefault": "true"
                 },
                 {
                     "portName": "normalize_from_center",
@@ -357,7 +365,7 @@
                     "portName": "extrusion_shape",
                     "portDirection": "input",
                     "portType": "MJCG::strandsExtrusionType",
-                    "portDefault": "Custom"
+                    "portDefault": "Tube"
                 },
                 {
                     "portName": "reverse_normals",
@@ -375,7 +383,7 @@
                     "portName": "twist",
                     "portDirection": "input",
                     "portType": "float",
-                    "portDefault": "0f"
+                    "portDefault": "300f"
                 },
                 {
                     "portName": "twist_profile",
@@ -423,7 +431,7 @@
                     "portName": "size",
                     "portDirection": "input",
                     "portType": "float",
-                    "portDefault": "1f",
+                    "portDefault": "30f",
                     "metadata": [
                         {
                             "metaName": "UISoftMin",
@@ -453,6 +461,21 @@
                                         "y": "1",
                                         "xn": "0.23553499999999999",
                                         "yn": "0.43300899999999998"
+                                    }
+                                }
+                            },
+                            {
+                                "point": {
+                                    "locked": "1",
+                                    "interpolation": "1",
+                                    "curveInterpolation": "0",
+                                    "pcn": {
+                                        "xp": "0.64042600000000005",
+                                        "yp": "0.335484",
+                                        "x": "1",
+                                        "y": "0.29999999999999999",
+                                        "xn": "1.359577",
+                                        "yn": "0.26451599999999997"
                                     }
                                 }
                             }
@@ -593,6 +616,48 @@
                         "y": "1f",
                         "z": "0f"
                     }
+                },
+                {
+                    "portName": "profile_blend_ramp",
+                    "portDirection": "input",
+                    "portType": "Math::FCurve",
+                    "portDefault": {
+                        "version": "2",
+                        "preExtrapolation": "0",
+                        "postExtrapolation": "0",
+                        "points": [
+                            {
+                                "point": {
+                                    "locked": "1",
+                                    "interpolation": "1",
+                                    "curveInterpolation": "0",
+                                    "pcn": {
+                                        "xp": "-0.10000000000000001",
+                                        "yp": "0",
+                                        "x": "0",
+                                        "y": "0",
+                                        "xn": "0.10000000000000001",
+                                        "yn": "0"
+                                    }
+                                }
+                            },
+                            {
+                                "point": {
+                                    "locked": "1",
+                                    "interpolation": "1",
+                                    "curveInterpolation": "0",
+                                    "pcn": {
+                                        "xp": "0.90000000000000002",
+                                        "yp": "1",
+                                        "x": "1",
+                                        "y": "1",
+                                        "xn": "1.1000000000000001",
+                                        "yn": "1"
+                                    }
+                                }
+                            }
+                        ]
+                    }
                 }
             ],
             "compounds": [
@@ -619,6 +684,11 @@
                                                     "metaValue": "504.958 85.8237"
                                                 },
                                                 {
+                                                    "metaName": "zValue",
+                                                    "metaType": "string",
+                                                    "metaValue": "36.000000"
+                                                },
+                                                {
                                                     "metaName": "io_ports",
                                                     "metadata": [
                                                         {
@@ -638,13 +708,11 @@
                                                         },
                                                         {
                                                             "metaName": "tube_sides"
+                                                        },
+                                                        {
+                                                            "metaName": "fcurve"
                                                         }
                                                     ]
-                                                },
-                                                {
-                                                    "metaName": "zValue",
-                                                    "metaType": "string",
-                                                    "metaValue": "36.000000"
                                                 }
                                             ]
                                         },
@@ -792,7 +860,7 @@
                         {
                             "metaName": "ViewportRect",
                             "metaType": "string",
-                            "metaValue": "452.5 -321.5 2882 2012"
+                            "metaValue": "454.5 -316 2880 2003"
                         }
                     ],
                     "ports": [
@@ -920,6 +988,11 @@
                             "portName": "transfer_indices",
                             "portDirection": "output",
                             "portType": "array<long>"
+                        },
+                        {
+                            "portName": "fcurve",
+                            "portDirection": "input",
+                            "portType": "Math::FCurve"
                         }
                     ],
                     "compounds": [
@@ -2856,6 +2929,11 @@
                                                             "metaValue": "-1658.15 1156.1"
                                                         },
                                                         {
+                                                            "metaName": "zValue",
+                                                            "metaType": "string",
+                                                            "metaValue": "39.000000"
+                                                        },
+                                                        {
                                                             "metaName": "io_ports",
                                                             "metadata": [
                                                                 {
@@ -2869,13 +2947,11 @@
                                                                 },
                                                                 {
                                                                     "metaName": "tube_end_cap"
+                                                                },
+                                                                {
+                                                                    "metaName": "fcurve"
                                                                 }
                                                             ]
-                                                        },
-                                                        {
-                                                            "metaName": "zValue",
-                                                            "metaType": "string",
-                                                            "metaValue": "39.000000"
                                                         }
                                                     ]
                                                 }
@@ -2931,7 +3007,7 @@
                                 {
                                     "metaName": "ViewportRect",
                                     "metaType": "string",
-                                    "metaValue": "-1212.1 -205 2369.2 1654"
+                                    "metaValue": "-1641.36 -500.285 2929.67 2037.54"
                                 }
                             ],
                             "ports": [
@@ -3076,6 +3152,11 @@
                                     "portDirection": "output",
                                     "portType": "array<array<long>>",
                                     "portIterationTarget": "true"
+                                },
+                                {
+                                    "portName": "fcurve",
+                                    "portDirection": "input",
+                                    "portType": "Math::FCurve"
                                 }
                             ],
                             "compounds": [
@@ -18173,6 +18254,11 @@
                                                                     "metaValue": "-335.419 2658.13"
                                                                 },
                                                                 {
+                                                                    "metaName": "zValue",
+                                                                    "metaType": "string",
+                                                                    "metaValue": "31.000000"
+                                                                },
+                                                                {
                                                                     "metaName": "io_ports",
                                                                     "metadata": [
                                                                         {
@@ -18213,13 +18299,11 @@
                                                                         },
                                                                         {
                                                                             "metaName": "close_extrusion"
+                                                                        },
+                                                                        {
+                                                                            "metaName": "fcurve"
                                                                         }
                                                                     ]
-                                                                },
-                                                                {
-                                                                    "metaName": "zValue",
-                                                                    "metaType": "string",
-                                                                    "metaValue": "31.000000"
                                                                 }
                                                             ]
                                                         },
@@ -18303,7 +18387,7 @@
                                         {
                                             "metaName": "ViewportRect",
                                             "metaType": "string",
-                                            "metaValue": "-849.696 2123 2121.39 1481"
+                                            "metaValue": "-853.942 2123 2130.88 1482"
                                         }
                                     ],
                                     "ports": [
@@ -18401,6 +18485,11 @@
                                             "portName": "face_vertex_uv_index",
                                             "portDirection": "output",
                                             "portType": "array<uint>"
+                                        },
+                                        {
+                                            "portName": "fcurve",
+                                            "portDirection": "input",
+                                            "portType": "Math::FCurve"
                                         }
                                     ],
                                     "compounds": [
@@ -22063,6 +22152,16 @@
                                                                             "metaValue": "2"
                                                                         },
                                                                         {
+                                                                            "metaName": "LayoutPos",
+                                                                            "metaType": "string",
+                                                                            "metaValue": "-849.914 2236.62"
+                                                                        },
+                                                                        {
+                                                                            "metaName": "zValue",
+                                                                            "metaType": "string",
+                                                                            "metaValue": "32.000000"
+                                                                        },
+                                                                        {
                                                                             "metaName": "io_ports",
                                                                             "metadata": [
                                                                                 {
@@ -22094,18 +22193,11 @@
                                                                                 },
                                                                                 {
                                                                                     "metaName": "end_profile"
+                                                                                },
+                                                                                {
+                                                                                    "metaName": "fcurve"
                                                                                 }
                                                                             ]
-                                                                        },
-                                                                        {
-                                                                            "metaName": "LayoutPos",
-                                                                            "metaType": "string",
-                                                                            "metaValue": "-849.914 2236.62"
-                                                                        },
-                                                                        {
-                                                                            "metaName": "zValue",
-                                                                            "metaType": "string",
-                                                                            "metaValue": "32.000000"
                                                                         }
                                                                     ]
                                                                 }
@@ -22152,7 +22244,7 @@
                                                 {
                                                     "metaName": "ViewportRect",
                                                     "metaType": "string",
-                                                    "metaValue": "-838.54 2257.12 2578.45 1800.08"
+                                                    "metaValue": "-1042.49 1664.46 2589.56 1801"
                                                 }
                                             ],
                                             "ports": [
@@ -22215,6 +22307,11 @@
                                                     "portName": "out_source_indices",
                                                     "portDirection": "output",
                                                     "portType": "array<long>"
+                                                },
+                                                {
+                                                    "portName": "fcurve",
+                                                    "portDirection": "input",
+                                                    "portType": "Math::FCurve"
                                                 }
                                             ],
                                             "compounds": [
@@ -22443,6 +22540,16 @@
                                                                                     "metaValue": "2"
                                                                                 },
                                                                                 {
+                                                                                    "metaName": "zValue",
+                                                                                    "metaType": "string",
+                                                                                    "metaValue": "58.000000"
+                                                                                },
+                                                                                {
+                                                                                    "metaName": "LayoutPos",
+                                                                                    "metaType": "string",
+                                                                                    "metaValue": "-1748.7 174.005"
+                                                                                },
+                                                                                {
                                                                                     "metaName": "io_ports",
                                                                                     "metadata": [
                                                                                         {
@@ -22453,18 +22560,11 @@
                                                                                         },
                                                                                         {
                                                                                             "metaName": "e"
+                                                                                        },
+                                                                                        {
+                                                                                            "metaName": "fcurve"
                                                                                         }
                                                                                     ]
-                                                                                },
-                                                                                {
-                                                                                    "metaName": "LayoutPos",
-                                                                                    "metaType": "string",
-                                                                                    "metaValue": "-1750.7 166.005"
-                                                                                },
-                                                                                {
-                                                                                    "metaName": "zValue",
-                                                                                    "metaType": "string",
-                                                                                    "metaValue": "47.000000"
                                                                                 }
                                                                             ]
                                                                         },
@@ -22646,7 +22746,7 @@
                                                         {
                                                             "metaName": "ViewportRect",
                                                             "metaType": "string",
-                                                            "metaValue": "-2371.5 -240.5 2882 2012"
+                                                            "metaValue": "-2370 -235 2880 2003"
                                                         }
                                                     ],
                                                     "ports": [
@@ -22718,6 +22818,11 @@
                                                             "portDirection": "output",
                                                             "portType": "array<long>",
                                                             "portIterationTarget": "true"
+                                                        },
+                                                        {
+                                                            "portName": "fcurve",
+                                                            "portDirection": "input",
+                                                            "portType": "Math::FCurve"
                                                         }
                                                     ],
                                                     "compounds": [
@@ -23142,14 +23247,14 @@
                                                                     "metaValue": "2"
                                                                 },
                                                                 {
-                                                                    "metaName": "LayoutPos",
-                                                                    "metaType": "string",
-                                                                    "metaValue": "-1065.93 330.26"
-                                                                },
-                                                                {
                                                                     "metaName": "zValue",
                                                                     "metaType": "string",
-                                                                    "metaValue": "49.000000"
+                                                                    "metaValue": "56.000000"
+                                                                },
+                                                                {
+                                                                    "metaName": "LayoutPos",
+                                                                    "metaType": "string",
+                                                                    "metaValue": "-1209.93 353.26"
                                                                 }
                                                             ]
                                                         },
@@ -23248,6 +23353,27 @@
                                                                     "metaValue": "48.000000"
                                                                 }
                                                             ]
+                                                        },
+                                                        {
+                                                            "nodeName": "evaluate_fcurve",
+                                                            "nodeType": "Core::FCurve::evaluate_fcurve",
+                                                            "metadata": [
+                                                                {
+                                                                    "metaName": "DisplayMode",
+                                                                    "metaType": "string",
+                                                                    "metaValue": "2"
+                                                                },
+                                                                {
+                                                                    "metaName": "LayoutPos",
+                                                                    "metaType": "string",
+                                                                    "metaValue": "-1008.5 9"
+                                                                },
+                                                                {
+                                                                    "metaName": "zValue",
+                                                                    "metaType": "string",
+                                                                    "metaValue": "59.000000"
+                                                                }
+                                                            ]
                                                         }
                                                     ],
                                                     "connections": [
@@ -23310,10 +23436,6 @@
                                                         {
                                                             "source": "lerp.interpolated",
                                                             "target": "get_from_custom.array"
-                                                        },
-                                                        {
-                                                            "source": "multiply.output",
-                                                            "target": "lerp.fraction"
                                                         },
                                                         {
                                                             "source": "to_float.float",
@@ -23390,6 +23512,18 @@
                                                         {
                                                             "source": "divide1.output",
                                                             "target": "to_float.from"
+                                                        },
+                                                        {
+                                                            "source": "multiply.output",
+                                                            "target": "evaluate_fcurve.x"
+                                                        },
+                                                        {
+                                                            "source": ".fcurve",
+                                                            "target": "evaluate_fcurve.fcurve"
+                                                        },
+                                                        {
+                                                            "source": "evaluate_fcurve.y",
+                                                            "target": "lerp.fraction"
                                                         }
                                                     ],
                                                     "values": [
@@ -23483,12 +23617,12 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "58.000000"
+                                                            "metaValue": "51.000000"
                                                         },
                                                         {
                                                             "metaName": "LayoutPos",
                                                             "metaType": "string",
-                                                            "metaValue": "1405.01 2202.89"
+                                                            "metaValue": "1405.01 2201.99"
                                                         }
                                                     ]
                                                 },
@@ -23509,7 +23643,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "38.000000"
+                                                            "metaValue": "37.000000"
                                                         }
                                                     ]
                                                 },
@@ -23534,7 +23668,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "35.000000"
+                                                            "metaValue": "34.000000"
                                                         }
                                                     ]
                                                 },
@@ -23555,7 +23689,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "39.000000"
+                                                            "metaValue": "38.000000"
                                                         }
                                                     ]
                                                 },
@@ -23576,7 +23710,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "40.000000"
+                                                            "metaValue": "39.000000"
                                                         }
                                                     ]
                                                 },
@@ -23597,7 +23731,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "48.000000"
+                                                            "metaValue": "47.000000"
                                                         }
                                                     ]
                                                 },
@@ -23622,7 +23756,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "47.000000"
+                                                            "metaValue": "46.000000"
                                                         }
                                                     ]
                                                 },
@@ -23643,7 +23777,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "43.000000"
+                                                            "metaValue": "42.000000"
                                                         }
                                                     ]
                                                 },
@@ -23664,7 +23798,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "46.000000"
+                                                            "metaValue": "45.000000"
                                                         }
                                                     ]
                                                 },
@@ -23685,7 +23819,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "49.000000"
+                                                            "metaValue": "48.000000"
                                                         }
                                                     ]
                                                 },
@@ -23706,7 +23840,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "36.000000"
+                                                            "metaValue": "35.000000"
                                                         }
                                                     ]
                                                 },
@@ -23727,7 +23861,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "37.000000"
+                                                            "metaValue": "36.000000"
                                                         }
                                                     ]
                                                 },
@@ -23748,7 +23882,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "41.000000"
+                                                            "metaValue": "40.000000"
                                                         }
                                                     ]
                                                 },
@@ -23769,7 +23903,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "42.000000"
+                                                            "metaValue": "41.000000"
                                                         }
                                                     ]
                                                 },
@@ -23790,7 +23924,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "45.000000"
+                                                            "metaValue": "44.000000"
                                                         }
                                                     ]
                                                 },
@@ -23811,7 +23945,7 @@
                                                         {
                                                             "metaName": "zValue",
                                                             "metaType": "string",
-                                                            "metaValue": "44.000000"
+                                                            "metaValue": "43.000000"
                                                         }
                                                     ]
                                                 },
@@ -23825,14 +23959,14 @@
                                                             "metaValue": "0"
                                                         },
                                                         {
-                                                            "metaName": "zValue",
-                                                            "metaType": "string",
-                                                            "metaValue": "60.000000"
-                                                        },
-                                                        {
                                                             "metaName": "LayoutPos",
                                                             "metaType": "string",
                                                             "metaValue": "-238.352 3756.54"
+                                                        },
+                                                        {
+                                                            "metaName": "zValue",
+                                                            "metaType": "string",
+                                                            "metaValue": "50.000000"
                                                         }
                                                     ]
                                                 }
@@ -23993,6 +24127,10 @@
                                                 {
                                                     "source": "decrement.output",
                                                     "target": "to_float.from"
+                                                },
+                                                {
+                                                    "source": ".fcurve",
+                                                    "target": "for_each__create_custom_positions.fcurve"
                                                 }
                                             ],
                                             "values": [
@@ -24010,6 +24148,47 @@
                                                     "valueName": "for_each__create_custom_positions.max_iterations",
                                                     "valueType": "long",
                                                     "value": "10"
+                                                },
+                                                {
+                                                    "valueName": "for_each__create_custom_positions.fcurve",
+                                                    "valueType": "Math::FCurve",
+                                                    "value": {
+                                                        "version": "2",
+                                                        "preExtrapolation": "0",
+                                                        "postExtrapolation": "0",
+                                                        "points": [
+                                                            {
+                                                                "point": {
+                                                                    "locked": "1",
+                                                                    "interpolation": "2",
+                                                                    "curveInterpolation": "0",
+                                                                    "pcn": {
+                                                                        "xp": "-0.99787300000000001",
+                                                                        "yp": "0.003225",
+                                                                        "x": "0",
+                                                                        "y": "0",
+                                                                        "xn": "0.99787199999999998",
+                                                                        "yn": "-0.0032260000000000001"
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "point": {
+                                                                    "locked": "1",
+                                                                    "interpolation": "2",
+                                                                    "curveInterpolation": "0",
+                                                                    "pcn": {
+                                                                        "xp": "0.91106399999999998",
+                                                                        "yp": "0.57258100000000001",
+                                                                        "x": "1",
+                                                                        "y": "1",
+                                                                        "xn": "1.0889359999999999",
+                                                                        "yn": "1.427419"
+                                                                    }
+                                                                }
+                                                            }
+                                                        ]
+                                                    }
                                                 }
                                             ],
                                             "reservedNodeNames": [
@@ -24079,14 +24258,14 @@
                                                     "metaValue": "2"
                                                 },
                                                 {
-                                                    "metaName": "LayoutPos",
-                                                    "metaType": "string",
-                                                    "metaValue": "129.467 2321.34"
-                                                },
-                                                {
                                                     "metaName": "zValue",
                                                     "metaType": "string",
                                                     "metaValue": "37.000000"
+                                                },
+                                                {
+                                                    "metaName": "LayoutPos",
+                                                    "metaType": "string",
+                                                    "metaValue": "129.467 2320.6"
                                                 }
                                             ]
                                         }
@@ -24187,6 +24366,10 @@
                                         {
                                             "source": ".end_profile",
                                             "target": "build_point_position.end_profile"
+                                        },
+                                        {
+                                            "source": ".fcurve",
+                                            "target": "build_point_position.fcurve"
                                         }
                                     ],
                                     "values": [
@@ -24274,6 +24457,47 @@
                                             "valueName": "build_point_position.end_profile",
                                             "valueType": "Object",
                                             "value": {}
+                                        },
+                                        {
+                                            "valueName": "build_point_position.fcurve",
+                                            "valueType": "Math::FCurve",
+                                            "value": {
+                                                "version": "2",
+                                                "preExtrapolation": "0",
+                                                "postExtrapolation": "0",
+                                                "points": [
+                                                    {
+                                                        "point": {
+                                                            "locked": "1",
+                                                            "interpolation": "2",
+                                                            "curveInterpolation": "0",
+                                                            "pcn": {
+                                                                "xp": "-0.99787300000000001",
+                                                                "yp": "0.003225",
+                                                                "x": "0",
+                                                                "y": "0",
+                                                                "xn": "0.99787199999999998",
+                                                                "yn": "-0.0032260000000000001"
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "point": {
+                                                            "locked": "1",
+                                                            "interpolation": "2",
+                                                            "curveInterpolation": "0",
+                                                            "pcn": {
+                                                                "xp": "0.91106399999999998",
+                                                                "yp": "0.57258100000000001",
+                                                                "x": "1",
+                                                                "y": "1",
+                                                                "xn": "1.0889359999999999",
+                                                                "yn": "1.427419"
+                                                            }
+                                                        }
+                                                    }
+                                                ]
+                                            }
                                         }
                                     ],
                                     "reservedNodeNames": [
@@ -30105,6 +30329,10 @@
                                 {
                                     "source": ".end_profile",
                                     "target": "build_custom_shape.end_profile"
+                                },
+                                {
+                                    "source": ".fcurve",
+                                    "target": "build_custom_shape.fcurve"
                                 }
                             ],
                             "values": [
@@ -30127,6 +30355,47 @@
                                     "valueName": "build_custom_shape.close_extrusion",
                                     "valueType": "bool",
                                     "value": "false"
+                                },
+                                {
+                                    "valueName": "build_custom_shape.fcurve",
+                                    "valueType": "Math::FCurve",
+                                    "value": {
+                                        "version": "2",
+                                        "preExtrapolation": "0",
+                                        "postExtrapolation": "0",
+                                        "points": [
+                                            {
+                                                "point": {
+                                                    "locked": "1",
+                                                    "interpolation": "2",
+                                                    "curveInterpolation": "0",
+                                                    "pcn": {
+                                                        "xp": "-0.99787300000000001",
+                                                        "yp": "0.003225",
+                                                        "x": "0",
+                                                        "y": "0",
+                                                        "xn": "0.99787199999999998",
+                                                        "yn": "-0.0032260000000000001"
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "point": {
+                                                    "locked": "1",
+                                                    "interpolation": "2",
+                                                    "curveInterpolation": "0",
+                                                    "pcn": {
+                                                        "xp": "0.91106399999999998",
+                                                        "yp": "0.57258100000000001",
+                                                        "x": "1",
+                                                        "y": "1",
+                                                        "xn": "1.0889359999999999",
+                                                        "yn": "1.427419"
+                                                    }
+                                                }
+                                            }
+                                        ]
+                                    }
                                 },
                                 {
                                     "valueName": "slice_data.geometry",
@@ -31411,7 +31680,7 @@
                                 {
                                     "metaName": "zValue",
                                     "metaType": "string",
-                                    "metaValue": "40.000000"
+                                    "metaValue": "41.000000"
                                 }
                             ]
                         },
@@ -31684,6 +31953,10 @@
                         {
                             "source": ".height_profile",
                             "target": "build_extrusion_data.height_profile"
+                        },
+                        {
+                            "source": ".fcurve",
+                            "target": "build_extrusion_data.fcurve"
                         }
                     ],
                     "values": [
@@ -31910,6 +32183,47 @@
                             "valueName": "build_extrusion_data.start_profile",
                             "valueType": "Object",
                             "value": {}
+                        },
+                        {
+                            "valueName": "build_extrusion_data.fcurve",
+                            "valueType": "Math::FCurve",
+                            "value": {
+                                "version": "2",
+                                "preExtrapolation": "0",
+                                "postExtrapolation": "0",
+                                "points": [
+                                    {
+                                        "point": {
+                                            "locked": "1",
+                                            "interpolation": "2",
+                                            "curveInterpolation": "0",
+                                            "pcn": {
+                                                "xp": "-0.99787300000000001",
+                                                "yp": "0.003225",
+                                                "x": "0",
+                                                "y": "0",
+                                                "xn": "0.99787199999999998",
+                                                "yn": "-0.0032260000000000001"
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "point": {
+                                            "locked": "1",
+                                            "interpolation": "2",
+                                            "curveInterpolation": "0",
+                                            "pcn": {
+                                                "xp": "0.91106399999999998",
+                                                "yp": "0.57258100000000001",
+                                                "x": "1",
+                                                "y": "1",
+                                                "xn": "1.0889359999999999",
+                                                "yn": "1.427419"
+                                            }
+                                        }
+                                    }
+                                ]
+                            }
                         },
                         {
                             "valueName": "select_shape_size.ribbon",
@@ -52526,7 +52840,7 @@
                         {
                             "metaName": "zValue",
                             "metaType": "string",
-                            "metaValue": "46.000000"
+                            "metaValue": "47.000000"
                         }
                     ]
                 },
@@ -52561,14 +52875,14 @@
                             "metaValue": "0"
                         },
                         {
-                            "metaName": "zValue",
-                            "metaType": "string",
-                            "metaValue": "47.000000"
-                        },
-                        {
                             "metaName": "LayoutPos",
                             "metaType": "string",
                             "metaValue": "981.109 630.811"
+                        },
+                        {
+                            "metaName": "zValue",
+                            "metaType": "string",
+                            "metaValue": "46.000000"
                         }
                     ]
                 },
@@ -52936,6 +53250,10 @@
                 {
                     "source": "prepare_start_geometry_data.degrees",
                     "target": "prepare_end_geometry_data.degrees"
+                },
+                {
+                    "source": ".profile_blend_ramp",
+                    "target": "build_extrusion_data.fcurve"
                 }
             ],
             "values": [
@@ -53055,6 +53373,47 @@
                                         "y": "0.5",
                                         "xn": "1.9645159999999999",
                                         "yn": "0.45483899999999999"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "valueName": "build_extrusion_data.fcurve",
+                    "valueType": "Math::FCurve",
+                    "value": {
+                        "version": "2",
+                        "preExtrapolation": "0",
+                        "postExtrapolation": "0",
+                        "points": [
+                            {
+                                "point": {
+                                    "locked": "1",
+                                    "interpolation": "2",
+                                    "curveInterpolation": "0",
+                                    "pcn": {
+                                        "xp": "-0.99787300000000001",
+                                        "yp": "0.003225",
+                                        "x": "0",
+                                        "y": "0",
+                                        "xn": "0.99787199999999998",
+                                        "yn": "-0.0032260000000000001"
+                                    }
+                                }
+                            },
+                            {
+                                "point": {
+                                    "locked": "1",
+                                    "interpolation": "2",
+                                    "curveInterpolation": "0",
+                                    "pcn": {
+                                        "xp": "0.91106399999999998",
+                                        "yp": "0.57258100000000001",
+                                        "x": "1",
+                                        "y": "1",
+                                        "xn": "1.0889359999999999",
+                                        "yn": "1.427419"
                                     }
                                 }
                             }
